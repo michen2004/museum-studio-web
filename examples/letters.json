@@ -1,0 +1,14 @@
+{
+  "case": "letters",
+  "artifact": "战国“黑夫”木牍家书",
+  "question": "写家书的两个普通士兵，最怕母亲担心什么？拍一部有对白、有转折的写实微电影。",
+  "profile": {
+    "level": "自动"
+  },
+  "style": "电影叙事",
+  "angle": "自动",
+  "duration": 150,
+  "provider": "deepseek",
+  "cinema": true,
+  "reuse": false
+}

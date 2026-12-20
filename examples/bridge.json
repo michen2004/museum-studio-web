@@ -1,0 +1,16 @@
+{
+  "case": "bridge",
+  "artifact": "赵州桥",
+  "question": "赵州桥的四个小拱是装饰吗？它为什么要这样设计，能演示结构原理吗？",
+  "profile": {
+    "level": "自动"
+  },
+  "style": "自动",
+  "angle": "自动",
+  "duration": 150,
+  "provider": "deepseek",
+  "sources": [],
+  "recognize": false,
+  "suggest": true,
+  "reuse": true
+}

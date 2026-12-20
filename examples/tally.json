@@ -1,0 +1,14 @@
+{
+  "case": "auto",
+  "artifact": "阳陵虎符",
+  "question": "阳陵虎符两半刻着相同的字，为什么调兵还要把它们合在一起？请让普通人的对话和行动讲清验合的原理与错金之美。",
+  "profile": {
+    "level": "自动"
+  },
+  "style": "电影叙事",
+  "angle": "自动",
+  "duration": 150,
+  "provider": "deepseek",
+  "cinema": true,
+  "reuse": false
+}

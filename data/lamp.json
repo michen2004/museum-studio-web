@@ -1,0 +1,10 @@
+{
+  "case": "auto",
+  "artifact": "河北博物院藏长信宫灯",
+  "question": "长信宫灯能调光吗？袖子和灯罩分别有什么用？局限又是什么？",
+  "style": "结构图解",
+  "duration": 120,
+  "provider": "deepseek",
+  "reuse": false,
+  "sources": []
+}

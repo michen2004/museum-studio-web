@@ -1,0 +1,20 @@
+{
+  "version": "bge-evidence-1.4",
+  "paired_gap": 0.12,
+  "subject_in_profile": "separate-tags-from-context-v2",
+  "matched_evidence": "title-or-same-evidence-v1",
+  "feedback": "explicit-angle-shrinkage-v2",
+  "weights": {
+    "S": 0.45,
+    "A": 0.25,
+    "D": 0.15,
+    "Q": 0.15
+  },
+  "mmr": {
+    "semantic": 0.6,
+    "relevance": 0.75
+  },
+  "single_interest_bonus": 0.6,
+  "topic_prompt": "parts-v1",
+  "template": "question-angles-claims-v1"
+}
