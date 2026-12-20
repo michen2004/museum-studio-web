@@ -1,4 +1,4 @@
-**[▶ 在线体验个性化推荐](https://michen2004.github.io/museum-studio-web/)**　·　[查看赵州桥完整分镜](https://michen2004.github.io/museum-studio-web/#board)　·　[逐镜图册](https://michen2004.github.io/museum-studio-web/atlas.html)　｜　无需安装、下载模型或填写密钥
+**[▶ 在线体验个性化推荐](https://michen2004.github.io/museum-studio-web/)**　·　**[观看四部成片和逐镜剧本](https://michen2004.github.io/museum-studio-web/films.html)**　·　[赵州桥分镜预演](https://michen2004.github.io/museum-studio-web/#board)　·　[逐镜图册](https://michen2004.github.io/museum-studio-web/atlas.html)　｜　无需安装、下载模型或填写密钥
 
 # 物证 · 博物馆影片工坊
 
@@ -8,7 +8,14 @@
 
 **在线试一试。** 打开演示，保留「长信宫灯」，点一下已选的「机械结构」，只留「绘画构图」。首选题会从调光与导烟变成宫女的姿态与装饰。切到「赵州桥」还能从推荐题跳到对应镜头。也可直接打开[第 13 镜「同一条水线」](https://michen2004.github.io/museum-studio-web/#shot-13)。
 
-在线版覆盖 11 个主题、71 道已审题目。BGE-M3 已提前计算 25 种兴趣组合的语义相似度，浏览器根据你的选择、讲解深度和反馈实时排序。偏好只在本页生效。赵州桥的 19 镜是预先制作的无声分镜，可按 150 秒时长自动翻页。自由提问、联网查证和生成新影片需要下方的本机版。[查看演示源码](https://github.com/michen2004/museum-studio-web/tree/gh-pages)
+在线版覆盖 11 个主题、71 道已审题目。BGE-M3 已提前计算 25 种兴趣组合的语义相似度，浏览器根据你的选择、讲解深度和反馈实时排序。偏好只在本页生效。首页的赵州桥示例是无声分镜预演，可按 150 秒时长自动翻页。自由提问、联网查证和生成新影片需要下方的本机版。[查看演示源码](https://github.com/michen2004/museum-studio-web/tree/gh-pages)
+
+**[作品展示](https://michen2004.github.io/museum-studio-web/films.html)** 收录 4 部有声成片。点封面直接播放，点「完整剧本」中的台词或「全部分镜」中的画面可定位到对应镜头。每部作品都附有史料与创作说明、可下载的逐镜脚本和中文字幕。影视情境和人物对白含艺术演绎。
+
+- [《七十七年》](https://michen2004.github.io/museum-studio-web/films.html#years) · 02:45 · 29 镜　从两张旧戏票讲起，追问一件物证为何走进展柜。
+- [《再念一遍》](https://michen2004.github.io/museum-studio-web/films.html#letter) · 02:30 · 22 镜　黑夫与惊的木牍家书里，母亲想再听哪一句？
+- [《两半虎符》](https://michen2004.github.io/museum-studio-web/films.html#tally) · 02:30 · 21 镜　两半铭文相同，为什么还要验合？
+- [《桥上的四处留白》](https://michen2004.github.io/museum-studio-web/films.html#bridge) · 02:30 · 19 镜　对照水位和桥肩开孔，理解敞肩结构。成片版与首页预演的台词和镜长略有不同。
 
 [快速启动](#快速启动) · [离线分镜示例](#离线分镜示例) · [系统架构](#系统架构) · [角色协作](#角色协作) · [推荐算法](#推荐算法) · [生成与审核](#生成与审核) · [模型配置](#模型配置) · [常见问题](#常见问题)
 
@@ -293,7 +300,7 @@ ComfyUI 的模型选择和节点连接写在 [studio/comfy.py](studio/comfy.py)�
 
 - 网页默认留空个人画像。可直接在网页填写，或在本机新建 `.runtime/profile.json` 作为可选默认值，例如 `{"interests":"历史、构图","level":"进阶"}`。关闭「沿用本项目偏好」后不使用该文件或反馈。浏览器只保存最近 40 条显式选题反馈。
 - [data/knowledge](data/knowledge) 和 [data/seed](data/seed) 提供随包史料。后续核准资料写入 `data/learned/`，旧版在 `data/history/`。片库、照片与输出默认写入 `runs/`。这些本地数据不随仓库发布，首次启动片库为空。
-- 本机识图的参考文件及摘要见 [data/references.json](data/references.json)。仓库不附原始照片或影片。阳陵虎符的验合镜头需另备[中国国家博物馆登记图对应的原件](https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247415.shtml)，放在 `media/yangling/nmc.jpg`。彩陶观察范例的专用构图需要原始登记照 `media/jar/photo.jpg`。缺失或不匹配时会拦截对应镜头，不能用其他图片充当原件。普通文物可在简报中添加自己的照片和机构来源。
+- 本机识图的参考文件及摘要见 [data/references.json](data/references.json)。主分支的本机安装包不附原始照片或影片。在线作品单独保存在 `gh-pages` 分支。阳陵虎符的验合镜头需另备[中国国家博物馆登记图对应的原件](https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247415.shtml)，放在 `media/yangling/nmc.jpg`。彩陶观察范例的专用构图需要原始登记照 `media/jar/photo.jpg`。缺失或不匹配时会拦截对应镜头，不能用其他图片充当原件。普通文物可在简报中添加自己的照片和机构来源。
 - 确认安装时可打开 [健康检查](http://127.0.0.1:8769/api/health)。这里显示配置与文件就绪情况，实际推理还取决于所装模型、节点和硬件。
 
 ## 常见问题
