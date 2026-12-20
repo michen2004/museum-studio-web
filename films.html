@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="在线播放《七十七年》《再念一遍》《两半虎符》《桥上的四处留白》，对照 91 个镜头的画面、对白、分镜与史料。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>作品展示 · 物证博物馆影片工坊</title>
+  <link rel="icon" type="image/svg+xml" href="seal.svg">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="films.css">
+  <script src="films/library.js" defer></script>
+  <script src="films.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="演示导航">
+      <a class="brand" href="./"><img width="34" height="34" src="seal.svg" alt="">物证<small>博物馆影片工坊</small></a>
+      <a href="./#choose">个性化推荐</a>
+      <a href="./#board">完整分镜</a>
+      <a href="films.html" class="films-link" aria-current="page">作品展示</a>
+      <a class="repo" href="https://github.com/michen2004/museum-studio-web#readme" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <noscript><p class="wrap">启用 JavaScript 可对照剧本和分镜。也可直接打开影片。</p>
+      <ul><li><a href="films/years/film.mp4">七十七年</a></li><li><a href="films/letter/film.mp4">再念一遍</a></li><li><a href="films/tally/film.mp4">两半虎符</a></li><li><a href="films/bridge/film.mp4">桥上的四处留白</a></li></ul>
+    </noscript>
+    <section id="shelf">
+      <div class="wrap">
+        <div class="marquee">
+          <div><p class="tag">物证　/　博物馆影片工坊</p>
+            <h1>作品展示</h1>
+            <p>从成片回到剧本，逐镜对照台词、镜头设计与史料出处。</p></div>
+          <div class="total"><b>04</b> 部作品 <i></i> <b>91</b> 个镜头</div>
+        </div>
+        <div id="grid"></div>
+        <p class="disclosure">本页收录已制作的影片，含 AI 生成画面与合成配音。历史微电影中的人物对白与情境含艺术演绎，史实范围见每部作品的「史料与创作说明」。</p>
+      </div>
+    </section>
+    <section id="theatre" class="wrap" hidden>
+      <div class="topline">
+        <a href="#all" id="back">← 全部作品</a>
+        <div id="switches" aria-label="切换作品"></div>
+      </div>
+      <div class="stage">
+        <div class="screen">
+          <video id="player" controls playsinline preload="metadata" aria-label="成片播放器" width="1280" height="720"></video>
+          <p id="problem" role="status" hidden>浏览器未能载入影片。请重试或通过下方链接直接打开 MP4。</p>
+          <div class="transport">
+            <button id="before" type="button">← 上一镜</button>
+            <span id="pos"></span>
+            <button id="after" type="button">下一镜 →</button>
+          </div>
+          <div id="info"></div>
+          <div class="downloads"><a id="mp4" rel="noopener" target="_blank">打开 MP4 ↗</a><a id="book" download>下载剧本与分镜 ↓</a><a id="srt" download>中文字幕 ↓</a></div>
+        </div>
+        <div class="deskbook">
+          <div class="tabs" role="group" aria-label="查看制作资料">
+            <button id="onair" aria-pressed="true" aria-controls="now">当前镜头</button>
+            <button id="dialogue" aria-pressed="false" aria-controls="scriptlist">完整剧本</button>
+            <button id="story" aria-pressed="false" aria-controls="storylist">全部分镜</button>
+          </div>
+          <div class="scrollbox" id="now" tabindex="0" aria-label="对应镜头的制作安排"></div>
+          <div class="scrollbox" id="scriptlist" tabindex="0" aria-label="全片对白" hidden></div>
+          <div class="scrollbox" id="storylist" tabindex="0" aria-label="全片逐镜取帧" hidden></div>
+        </div>
+      </div>
+      <details class="references" id="refs">
+        <summary>史料与创作说明</summary>
+        <div id="facts"></div>
+      </details>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="./">← 返回在线体验</a><a href="https://github.com/michen2004/museum-studio-web#readme" target="_blank" rel="noopener">查看项目与部署说明 ↗</a></div></footer>
+</body></html>

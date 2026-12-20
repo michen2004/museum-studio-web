@@ -210,3 +210,17 @@ footer .wrap{font-size:13px;color:#4f6963;padding:20px 0}
  .stats{flex-wrap:wrap;gap:6px}
  .tag{font-size:10px}.repo{font-size:11px}
 }
+
+.films-link{color:var(--rust);font-weight:650}
+.films-link[aria-current=page]{text-decoration:underline;text-underline-offset:8px}
+.board-links{display:flex;align-items:center;gap:10px}
+.film-shortcut{display:inline-block;margin-top:13px;color:var(--pine);font-size:13px;font-weight:600}
+@media(max-width:640px){
+ nav .repo{display:none}
+ .board-links{flex-wrap:wrap;gap:6px}
+}
+@media(max-width:400px){
+ nav{gap:9px;font-size:12px}
+ nav .brand{font-size:18px;gap:4px}
+ nav .brand img{width:24px;height:24px}
+}

@@ -103,6 +103,12 @@ function topic(sub, item, rank, weights, open) {
     }
     body.append(match);
   }
+  const connection = {'赵州桥':['bridge','桥上的四处留白'],'阳陵虎符':['tally','两半虎符'],'黑夫木牍家书':['letter','再念一遍']}[sub.name];
+  if(connection){
+    const link=el('a','▶ 同题材成片《'+connection[1]+'》与剧本 →','film-shortcut');
+    link.href='films.html#'+connection[0];
+    body.append(link);
+  }
   const row = el('div',undefined,'tools'), group = el('div',undefined,'votes');
   const mark = votes.find(([id]) => id === item.id)?.[1];
   for (const v of [1,-1]) {
