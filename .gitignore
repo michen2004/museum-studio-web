@@ -1,10 +1,21 @@
-# The public tree contains only the web runtime, templates and verified seed data.
+# Public runtime, templates, verified seed data and selected documentation.
 /*
 !/.gitignore
 !/.env.example
 !/README.md
 !/start.cmd
 !/requirements.txt
+
+!/docs/
+/docs/*
+!/docs/images/
+/docs/images/*
+!/docs/images/studio.png
+!/docs/images/storyboard.png
+!/docs/images/recommendation.png
+!/docs/images/evidence.png
+!/docs/images/architecture.svg
+!/docs/images/agents.svg
 
 !/studio/
 /studio/*
